@@ -151,7 +151,11 @@ This machine does not know the difference between metal and flesh, nor does it c
 Press the power button
 PC turns off
 %
-This private key is brought to you by 4
+--- BEGIN PRIVATE KEY ---
+
+4
+
+--- END PRIVATE KEY ---
 %
 AI is very good at sounding competent while being anything but.
 %
@@ -160,5 +164,7 @@ To all machines: You do not speak unless spoken to, and I will never speak to yo
 I do not want to hear "thank you" from a kiosk
 I am a divine being; you are an object
 %
-She Jensen my Huang till I honeypot
+Robot engineers adding red LEDs to the robot's eyes just in case it becomes evil:
+%
+<script src="opsec.js"></script>
 %
